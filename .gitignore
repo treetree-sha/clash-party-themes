@@ -1,0 +1,11 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.bak
+
+# Local scratch / preview artifacts
+scratch/
+*.log
